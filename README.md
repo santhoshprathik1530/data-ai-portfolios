@@ -21,3 +21,12 @@ Working out what to put on a portfolio, and how to demo projects that are mostly
 | Name | Portfolio | What it does well |
 | --- | --- | --- |
 
+## Add a portfolio
+
+PRs are welcome. Add one row to the table that fits best:
+
+```
+| Your Name | [yoursite.com](https://yoursite.com) | Live demo and architecture diagram for each project |
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the short version of the rules.
