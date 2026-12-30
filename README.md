@@ -6,29 +6,15 @@ Working out what to put on a portfolio, and how to demo projects that are mostly
 
 ## Portfolios
 
-The `xyz.com` rows are samples to show the format. Add yours right below the last row in a section.
-
-### Data Engineering
+The first row is a sample. Add yours at the bottom of the table.
 
 | Name | Role | Link |
 | --- | --- | --- |
 | Sample Name | Data Engineer | [xyz.com](https://example.com) |
 
-### AI / Machine Learning
-
-| Name | Role | Link |
-| --- | --- | --- |
-| Sample Name | AI Engineer | [xyz.com](https://example.com) |
-
-### Data Science & Analytics
-
-| Name | Role | Link |
-| --- | --- | --- |
-| Sample Name | Data Analyst | [xyz.com](https://example.com) |
-
 ## Add a portfolio
 
-PRs are welcome. Add one row to the table that fits best:
+PRs are welcome. Add one row to the table:
 
 ```
 | Your Name | Your Role | [yoursite.com](https://yoursite.com) |

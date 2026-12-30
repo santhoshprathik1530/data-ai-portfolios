@@ -1,7 +1,7 @@
 # Contributing
 
 1. Fork this repo and edit `README.md`.
-2. Add one row to the bottom of the section that fits best.
+2. Add one row to the bottom of the table.
 3. Open a pull request.
 
 ## Guidelines
