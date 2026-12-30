@@ -6,20 +6,25 @@ Working out what to put on a portfolio, and how to demo projects that are mostly
 
 ## Portfolios
 
+The `xyz.com` rows are samples to show the format. Add yours right below the last row in a section.
+
 ### Data Engineering
 
 | Name | Portfolio | What it does well |
 | --- | --- | --- |
+| Sample Name | [xyz.com](https://example.com) | Sample row: pipeline architecture diagrams and a short write-up per project |
 
 ### AI / Machine Learning
 
 | Name | Portfolio | What it does well |
 | --- | --- | --- |
+| Sample Name | [xyz.com](https://example.com) | Sample row: live model demo with a link to the code |
 
 ### Data Science & Analytics
 
 | Name | Portfolio | What it does well |
 | --- | --- | --- |
+| Sample Name | [xyz.com](https://example.com) | Sample row: interactive dashboards with the business question explained |
 
 ## Add a portfolio
 
