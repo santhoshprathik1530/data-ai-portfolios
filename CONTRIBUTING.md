@@ -8,6 +8,6 @@
 
 - The portfolio should be about data engineering, analytics, data science or AI.
 - The link should be public and working.
-- Use the last column to say what others can learn from it, in one line.
+- Fill in all three columns: name, role and link.
 - Share your own portfolio, or one whose owner is happy to be listed.
 - Want your entry changed or removed? Open an issue or a PR.

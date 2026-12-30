@@ -10,28 +10,28 @@ The `xyz.com` rows are samples to show the format. Add yours right below the las
 
 ### Data Engineering
 
-| Name | Portfolio | What it does well |
+| Name | Role | Link |
 | --- | --- | --- |
-| Sample Name | [xyz.com](https://example.com) | Sample row: pipeline architecture diagrams and a short write-up per project |
+| Sample Name | Data Engineer | [xyz.com](https://example.com) |
 
 ### AI / Machine Learning
 
-| Name | Portfolio | What it does well |
+| Name | Role | Link |
 | --- | --- | --- |
-| Sample Name | [xyz.com](https://example.com) | Sample row: live model demo with a link to the code |
+| Sample Name | AI Engineer | [xyz.com](https://example.com) |
 
 ### Data Science & Analytics
 
-| Name | Portfolio | What it does well |
+| Name | Role | Link |
 | --- | --- | --- |
-| Sample Name | [xyz.com](https://example.com) | Sample row: interactive dashboards with the business question explained |
+| Sample Name | Data Analyst | [xyz.com](https://example.com) |
 
 ## Add a portfolio
 
 PRs are welcome. Add one row to the table that fits best:
 
 ```
-| Your Name | [yoursite.com](https://yoursite.com) | Live demo and architecture diagram for each project |
+| Your Name | Your Role | [yoursite.com](https://yoursite.com) |
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the short version of the rules.

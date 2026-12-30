@@ -1,6 +1,8 @@
-**Portfolio link:**
+**Name:**
 
-**What does it do well?**
+**Role:**
+
+**Portfolio link:**
 
 - [ ] The link is public and works
 - [ ] This is my portfolio, or the owner is happy to be listed
